@@ -1,0 +1,4 @@
+"Demographic_Variable","Chi2_Statistic","p_value","Significant"
+"Gender (Face1)",6.076,0.054,FALSE
+"Age (Face2)",6.746,0.3228,FALSE
+"Income (Face3)",10.711,0.031,TRUE
